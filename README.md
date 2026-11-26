@@ -3,6 +3,10 @@
   <a href="https://bscscan.com/token/0x4a6c3ea9e7132ad217c31f8252119f08c801366e#code" target="_blank">BscScan (PANGA):</a></p>
 </div>
 <div align="center">
+  <p>🔗 <strong>Enlace directo a BSC:</strong><br>
+  <a href="https://bscscan.com/token/0xe89a942f4e8f0be40b4c8519d25e03947c908556#code" target="_blank">BscScan (PANGA):</a></p>
+</div>
+<div align="center">
   <a href="https://raw.githubusercontent.com/figueredo56/PANGA_TOKEN-/c190b4e5d2bf3bf7d9347891a7a7698e4b69cd94/296-sin-t%C3%ADtulo_20260926210031%20(1).svg" target="_blank">
     <img src="https://raw.githubusercontent.com/figueredo56/PANGA_TOKEN-/c190b4e5d2bf3bf7d9347891a7a7698e4b69cd94/296-sin-t%C3%ADtulo_20260926210031%20(1).svg" alt="PANGA Logo" width="220"/>
   </a>
@@ -38,7 +42,7 @@ Para entender la profundidad de PANGA, es vital analizar nuestra arquitectura:
 | **Suministro Total** | 1,000,000 `$PANGA` (DeFi) |
 | **Red de Operación** | Binance Smart Chain (BEP20) |
 | **Contrato Inteligente PANGA** | `0x4a6c3ea9e7132ad217c31f8252119f08c801366e` |
-| **Contrato Inteligente ZARD (Motor Ancla)** | `0xE2879d1172215E728472D7827586bd2796aFA3fB` |
+| **Contrato Inteligente PANGA2 (Motor Ancla)** | `0xe89a942f4e8f0be40b4c8519d25e03947c908556` |
 
 ---
 ![ZAARD INNOVATION Ecosystem](https://photos.pinksale.finance/file/pinksale-logo-upload/1793580450953-6f185aa92d9ef625377310eff59ba2ab.png)
