@@ -1,10 +1,6 @@
 <div align="center">
   <p>🔗 <strong>Enlace directo a BSC:</strong><br>
-  <a href="https://bscscan.com/token/0x4a6c3ea9e7132ad217c31f8252119f08c801366e#code" target="_blank">BscScan (PANGA):</a></p>
-</div>
-<div align="center">
-  <p>🔗 <strong>Enlace directo a BSC:</strong><br>
-  <a href="https://bscscan.com/token/0xe89a942f4e8f0be40b4c8519d25e03947c908556#code" target="_blank">BscScan (PANGA):</a></p>
+  <a href="https://bscscan.com/token/0x72faa326fa27a920a351f04e7abcbc4de522cea4#code" target="_blank">BscScan (PANGA):</a></p>
 </div>
 <div align="center">
   <a href="https://raw.githubusercontent.com/figueredo56/PANGA_TOKEN-/c190b4e5d2bf3bf7d9347891a7a7698e4b69cd94/296-sin-t%C3%ADtulo_20260926210031%20(1).svg" target="_blank">
@@ -28,8 +24,8 @@ Nuestra visión es simple pero ambiciosa: Crear un puente donde la **IA (Intelig
 ### 📄 Documentación Estratégica (The Knowledge Base)
 Para entender la profundidad de PANGA, es vital analizar nuestra arquitectura:
 
-*   **🚀 Whitepaper de PANGA:** (Próximamente) - El manifiesto económico y distribución estratégica.
-*   **🟡 Yellowpaper Técnico:** (Próximamente) - Detalles sobre la implementación del contrato y algoritmos de IA.
+-   **🚀 Whitepaper de PANGA:** (Próximamente) - El manifiesto económico y distribución estratégica.
+-   **🟡 Yellowpaper Técnico:** (Próximamente) - Detalles sobre la implementación del contrato y algoritmos de IA.
 
 ---
 
@@ -41,8 +37,7 @@ Para entender la profundidad de PANGA, es vital analizar nuestra arquitectura:
 | **Decimales** | 18 |
 | **Suministro Total** | 1,000,000 `$PANGA` (DeFi) |
 | **Red de Operación** | Binance Smart Chain (BEP20) |
-| **Contrato Inteligente PANGA** | `0x4a6c3ea9e7132ad217c31f8252119f08c801366e` |
-| **Contrato Inteligente PANGA2 (Motor Ancla)** | `0xe89a942f4e8f0be40b4c8519d25e03947c908556` |
+| **Contrato Inteligente PANGA** | `0x72faa326fa27a920a351f04e7abcbc4de522cea4` |
 
 ---
 ![ZAARD INNOVATION Ecosystem](https://photos.pinksale.finance/file/pinksale-logo-upload/1793580450953-6f185aa92d9ef625377310eff59ba2ab.png)
@@ -55,8 +50,8 @@ El ecosistema **ZAARD INNOVATION** está diseñado con una arquitectura financie
 
 - **Sinergia Orgánica de Ingresos:** Ambos tokens operan de forma complementaria para generar liquidez y estabilidad en el mercado.
 - **Estrategia de Ciclos (ZARD / PANGA):** 
-  * Cuando **PANGA** presente un punto de entrada estratégico o corrección, puedes retirar o tomar ganancias de **ZARD** para inyectar liquidez directa a **PANGA**.
-  * Al consolidar y tomar ganancias en **PANGA** tras su subida, puedes reintegrar el capital hacia **ZARD**, cerrando un ciclo continuo de preservación y crecimiento de valor dentro del ecosistema.
+  - Cuando **PANGA** presente un punto de entrada estratégico o corrección, puedes retirar o tomar ganancias de **ZARD** para inyectar liquidez directa a **PANGA**.
+  - Al consolidar y tomar ganancias en **PANGA** tras su subida, puedes reintegrar el capital hacia **ZARD**, cerrando un ciclo continuo de preservación y crecimiento de valor dentro del ecosistema.
 
 ---
 
@@ -73,7 +68,7 @@ El ecosistema **ZAARD INNOVATION** está diseñado con una arquitectura financie
 
 ## 🔀 Accesos Directos de Intercambio en PancakeSwap
 
-Haz clic en los siguientes botones oficiales para ejecutar tus operaciones de swap directamente en BNB Smart Chain (actualizados con el nuevo contrato de `$ZARD`):
+Haz clic en los siguientes botones oficiales para ejecutar tus operaciones de swap directamente en BNB Smart Chain (actualizados con el contrato vigente de `$PANGA` y el nuevo contrato de `$ZARD`):
 
 ### 🟡 Swap de BNB a ZARD (Nuevo Contrato)
 [![Swap BNB a ZARD](https://img.shields.io/badge/PancakeSwap-Comprar%20ZARD%20con%20BNB-F3BA2F?style=for-the-badge&logo=pancakeswap&logoColor=black)](https://pancakeswap.finance/swap?outputCurrency=0xE2879d1172215E728472D7827586bd2796aFA3fB)
@@ -81,12 +76,12 @@ Haz clic en los siguientes botones oficiales para ejecutar tus operaciones de sw
 ---
 
 ### 🟢 Swap de BNB a PANGA
-[![Swap BNB a PANGA](https://img.shields.io/badge/PancakeSwap-Comprar%20PANGA%20con%20BNB-10B981?style=for-the-badge&logo=pancakeswap&logoColor=white)](https://pancakeswap.finance/swap?outputCurrency=0x4a6c3ea9e7132ad217c31f8252119f08c801366e)
+[![Swap BNB a PANGA](https://img.shields.io/badge/PancakeSwap-Comprar%20PANGA%20con%20BNB-10B981?style=for-the-badge&logo=pancakeswap&logoColor=white)](https://pancakeswap.finance/swap?outputCurrency=0x72faa326fa27a920a351f04e7abcbc4de522cea4)
 
 ---
 
 ### 🟣 Swap Directo ZARD ↔ PANGA (Rotación de Liquidez Actualizada)
-[![Rotar ZARD a PANGA](https://img.shields.io/badge/PancakeSwap-Rotar%20ZARD%20a%20PANGA-6366F1?style=for-the-badge&logo=pancakeswap&logoColor=white)](https://pancakeswap.finance/swap?inputCurrency=0xE2879d1172215E728472D7827586bd2796aFA3fB&outputCurrency=0x4a6c3ea9e7132ad217c31f8252119f08c801366e)
+[![Rotar ZARD a PANGA](https://img.shields.io/badge/PancakeSwap-Rotar%20ZARD%20a%20PANGA-6366F1?style=for-the-badge&logo=pancakeswap&logoColor=white)](https://pancakeswap.finance/swap?inputCurrency=0xE2879d1172215E728472D7827586bd2796aFA3fB&outputCurrency=0x72faa326fa27a920a351f04e7abcbc4de522cea4)
 
 ---
 
@@ -127,42 +122,42 @@ El intercambio no es solo una función técnica, es una herramienta de arbitraje
 
 ## 💎 Información del Contrato Oficial
 
-*   **PANGA / BNB (BEP-20):** `0x4a6c3ea9e7132ad217c31f8252119f08c801366e`
-*   **ZARD / BNB (BEP-20 Official):** `0xE2879d1172215E728472D7827586bd2796aFA3fB`
+-   **PANGA / BNB (BEP-20):** `0x72faa326fa27a920a351f04e7abcbc4de522cea4`
+-   **ZARD / BNB (BEP-20 Official):** `0xE2879d1172215E728472D7827586bd2796aFA3fB`
 
 ---
 
 ## 🚀 Módulos & Componentes Incluidos
 
 ### 1. Rastreo en Vivo (Analytics & Charts)
-*   Monitoreo en tiempo real de gráficos de velas y libros de órdenes (Order Books) mediante widgets embebidos de **DexScreener**.
-*   Enlaces directos de analítica avanzada con **Binance Web3** y exploradores de bloques oficiales (**BscScan**).
+-   Monitoreo en tiempo real de gráficos de velas y libros de órdenes (Order Books) mediante widgets embebidos de **DexScreener**.
+-   Enlaces directos de analítica avanzada con **Binance Web3** y exploradores de bloques oficiales (**BscScan**).
 
 ### 2. Intercambio Descentralizado (PancakeSwap AMM)
-*   Enrutamiento optimizado para la conversión instantánea de **BNB ➔ PANGA** y **ZARD ➔ PANGA** bajo los pools de liquidez V2/V3 de PancakeSwap.
+-   Enrutamiento optimizado para la conversión instantánea de **BNB ➔ PANGA** y **ZARD ➔ PANGA** bajo los pools de liquidez V2/V3 de PancakeSwap.
 
 ### 3. Gobernanza Inmutable & Verificación de Seguridad
-*   Registro criptográfico oficial que avala la renuncia de privilegios de administrador (**Ownership Renounced**).
-*   **TX Hash de Renuncia (PANGA):** `0x0c035b3e1f243f9ca3762f8adc20b81316a61ca3f6bd4a68c0ac05cb9fba4431`
-*   Validaciones de contratos y firmas auditadas bajo estándares institucionales.
+-   Registro criptográfico oficial que avala la renuncia de privilegios de administrador (**Ownership Renounced**).
+-   **TX Hash de Renuncia (PANGA):** `0x0c035b3e1f243f9ca3762f8adc20b81316a61ca3f6bd4a68c0ac05cb9fba4431`
+-   Validaciones de contratos y firmas auditadas bajo estándares institucionales.
 
 ---
 
 ## 🌐 Accesos Directos & Enlaces de Interés
 
-*   **PANGA / Binance Web3:** [Analizar Token en Binance](https://app.binance.com/uni-qr/web3-token-details?utm_medium=share&tokenCA=0x4a6c3ea9e7132ad217c31f8252119f08c801366e&binanceChainId=56&chain=bsc)
-*   **PANGA / DexScreener:** [Ver Gráfico en Vivo](https://dexscreener.com/bsc/0x4a6c3ea9e7132ad217c31f8252119f08c801366e)
-*   **Swap Directo PANGA:** [Intercambiar en PancakeSwap](https://pancakeswap.finance/swap?outputCurrency=0x4a6c3ea9e7132ad217c31f8252119f08c801366e)
-*   **Auditoría de Renuncia:** [Verificar en BscScan](https://bscscan.com/tx/0x0c035b3e1f243f9ca3762f8adc20b81316a61ca3f6bd4a68c0ac05cb9fba4431)
-*   **Verificación de Firma:** [Verificar Firma](https://etherscan.io/verifySig/340800)
+-   **PANGA / Binance Web3:** [Analizar Token en Binance](https://app.binance.com/uni-qr/web3-token-details?utm_medium=share&tokenCA=0x72faa326fa27a920a351f04e7abcbc4de522cea4&binanceChainId=56&chain=bsc)
+-   **PANGA / DexScreener:** [Ver Gráfico en Vivo](https://dexscreener.com/bsc/0x72faa326fa27a920a351f04e7abcbc4de522cea4)
+-   **Swap Directo PANGA:** [Intercambiar en PancakeSwap](https://pancakeswap.finance/swap?outputCurrency=0x72faa326fa27a920a351f04e7abcbc4de522cea4)
+-   **Auditoría de Renuncia:** [Verificar en BscScan](https://bscscan.com/tx/0x0c035b3e1f243f9ca3762f8adc20b81316a61ca3f6bd4a68c0ac05cb9fba4431)
+-   **Verificación de Firma:** [Verificar Firma](https://etherscan.io/verifySig/340800)
 
 ---
 
 ## 🛠️ Tecnologías Utilizadas
 
-*   **HTML5 / CSS3** (Diseño responsivo con contenedores adaptativos y efectos visuales de iluminación CSS).
-*   **JavaScript / Responsive Flexbox & Grid** para la disposición de paneles y tarjetas interactivas.
-*   **BEP-20 Smart Contracts** en la red de **BNB Smart Chain (BSC)**.
+-   **HTML5 / CSS3** (Diseño responsivo con contenedores adaptativos y efectos visuales de iluminación CSS).
+-   **JavaScript / Responsive Flexbox & Grid** para la disposición de paneles y tarjetas interactivas.
+-   **BEP-20 Smart Contracts** en la red de **BNB Smart Chain (BSC)**.
 
 ---
 *Desarrollado con altos estándares de calidad técnica para la comunidad de PANGA.*
